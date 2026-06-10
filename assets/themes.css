@@ -1,0 +1,109 @@
+/* ============================================================
+   themes.css — preset palettes. Applied via [data-theme="..."]
+   on <html>. The live customizer can override any of these by
+   setting the same variables inline on the root element.
+   ============================================================ */
+
+/* ---------- WHITE / MINIMAL (also the :root default) ---------- */
+[data-theme="white"] {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f5f5f7;
+  --border: #e6e6ec;
+  --text: #16161d;
+  --muted: #6c6c79;
+  --primary: #16161d;
+  --primary-contrast: #ffffff;
+  --accent: #5b5bff;
+  --accent-2: #00b894;
+  --ring: rgba(91, 91, 255, .4);
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(20,20,40,.07);
+  --shadow-lg: 0 24px 60px rgba(20,20,40,.13);
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --hero-gradient: linear-gradient(135deg,#fafafe,#f1f1f7);
+  --hero-text: #16161d;
+  --header-bg: rgba(255,255,255,.82);
+}
+
+/* ---------- RAINBOW ---------- */
+[data-theme="rainbow"] {
+  --bg: #fffdf9;
+  --surface: #ffffff;
+  --surface-2: #fff4fb;
+  --border: #ffd9ef;
+  --text: #1c1130;
+  --muted: #7a6a8a;
+  --primary: #6a2cff;
+  --primary-contrast: #ffffff;
+  --accent: #ff2d8e;
+  --accent-2: #00c2c7;
+  --ring: rgba(106,44,255,.4);
+  --radius: 22px;
+  --shadow: 0 12px 32px rgba(255,45,142,.14);
+  --shadow-lg: 0 26px 60px rgba(106,44,255,.22);
+  --font-display: "Baloo 2", "Space Grotesk", system-ui, sans-serif;
+  --hero-gradient: linear-gradient(120deg,#ff5f6d,#ffc371 22%,#fffb7d 40%,#7afcb2 58%,#3aa0ff 76%,#b46bff);
+  --hero-text: #1c1130;
+  --header-bg: rgba(255,253,249,.78);
+}
+[data-theme="rainbow"] .brand__mark { background: linear-gradient(135deg,#ff2d8e,#6a2cff); }
+[data-theme="rainbow"] .btn { background: linear-gradient(135deg,#ff2d8e,#6a2cff); border: 0; }
+[data-theme="rainbow"] .btn--ghost { background: transparent; }
+[data-theme="rainbow"] .badge { background: linear-gradient(135deg,#ff7a00,#ff2d8e); }
+[data-theme="rainbow"] h1, [data-theme="rainbow"] .price {
+  background: linear-gradient(120deg,#ff2d8e,#6a2cff 50%,#00c2c7);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+}
+[data-theme="rainbow"] .marquee { background: linear-gradient(90deg,#ff2d8e,#6a2cff,#00c2c7,#ff2d8e); }
+
+/* ---------- PINK / UNICORN ---------- */
+[data-theme="pink"] {
+  --bg: #fff5fb;
+  --surface: #ffffff;
+  --surface-2: #ffe9f6;
+  --border: #ffd0ea;
+  --text: #4a1d3f;
+  --muted: #a06f93;
+  --primary: #ff4fa3;
+  --primary-contrast: #ffffff;
+  --accent: #c86bff;
+  --accent-2: #ff8fcf;
+  --ring: rgba(255,79,163,.4);
+  --radius: 26px;
+  --shadow: 0 12px 30px rgba(255,79,163,.18);
+  --shadow-lg: 0 26px 60px rgba(255,79,163,.26);
+  --font-display: "Baloo 2", "Space Grotesk", system-ui, sans-serif;
+  --hero-gradient: linear-gradient(135deg,#ffd9ee,#ffeaf7 45%,#f3e0ff);
+  --hero-text: #4a1d3f;
+  --header-bg: rgba(255,245,251,.82);
+}
+[data-theme="pink"] .brand__mark { background: linear-gradient(135deg,#ff4fa3,#c86bff); }
+[data-theme="pink"] .btn { background: linear-gradient(135deg,#ff4fa3,#c86bff); border: 0; }
+[data-theme="pink"] .btn--ghost { background: transparent; }
+
+/* ---------- DARK / NEON ---------- */
+[data-theme="dark"] {
+  --bg: #0c0c14;
+  --surface: #15151f;
+  --surface-2: #1d1d2b;
+  --border: #2a2a3d;
+  --text: #ececf4;
+  --muted: #9a9ab0;
+  --primary: #00e0c6;
+  --primary-contrast: #04110f;
+  --accent: #b14bff;
+  --accent-2: #ff3d8b;
+  --ring: rgba(0,224,198,.45);
+  --radius: 16px;
+  --shadow: 0 12px 34px rgba(0,0,0,.5);
+  --shadow-lg: 0 26px 60px rgba(0,0,0,.6);
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --hero-gradient: radial-gradient(1200px 500px at 20% 0%, rgba(177,75,255,.30), transparent 60%), radial-gradient(900px 500px at 90% 30%, rgba(0,224,198,.22), transparent 55%), #0c0c14;
+  --hero-text: #eccef4;
+  --header-bg: rgba(12,12,20,.78);
+}
+[data-theme="dark"] .btn:not(.btn--ghost) { box-shadow: 0 0 0 1px rgba(0,224,198,.4), 0 8px 30px rgba(0,224,198,.25); }
+[data-theme="dark"] .card:hover { box-shadow: 0 0 0 1px var(--accent), var(--shadow-lg); }
+[data-theme="dark"] input[type="color"] { background: var(--surface-2); }
+[data-theme="dark"] h1 { text-shadow: 0 0 30px rgba(177,75,255,.4); }

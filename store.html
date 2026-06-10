@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="white">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KYLER — Official Store</title>
+  <meta name="description" content="Official merch store — tees, hoodies, and branded goods. Built by Kyler." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Baloo+2:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/base.css" />
+  <link rel="stylesheet" href="assets/themes.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛍️</text></svg>" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container site-header__row">
+      <a href="#top" class="brand"><span class="brand__mark">K</span> KYLER</a>
+      <nav class="nav">
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#watch">Watch</a>
+        <a class="nav__cta" href="index.html">All themes →</a>
+        <button class="icon-btn" id="cartBtn" aria-label="Open cart" title="Cart">
+          🛒<span class="cart-count" id="cartCount" style="display:none">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="fx-layer" data-sparkles aria-hidden="true"></div>
+    <div class="container">
+      <div class="hero__inner">
+        <div>
+          <span class="hero__pill">🔥 New drop just landed</span>
+          <h1>Wear the brand.<br>Own the vibe.</h1>
+          <p class="hero__lead">Limited-run tees, hoodies, and branded goods designed and dropped by Kyler. Small batches, big energy — grab yours before it sells out.</p>
+          <div class="hero__cta">
+            <a href="#shop" class="btn">Shop the drop</a>
+            <a href="#about" class="btn btn--ghost">My story</a>
+          </div>
+        </div>
+        <div class="hero__art">
+          <svg class="unicorn-mascot" width="160" height="160" viewBox="0 0 200 200" style="position:absolute;top:14px;right:14px;z-index:2" aria-hidden="true">
+            <defs><linearGradient id="uMane" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ff2d8e"/><stop offset=".5" stop-color="#c86bff"/><stop offset="1" stop-color="#00c2c7"/>
+            </linearGradient></defs>
+            <ellipse cx="100" cy="120" rx="52" ry="46" fill="#fff" stroke="#ffd0ea" stroke-width="3"/>
+            <path d="M100 36 L112 78 L88 78 Z" fill="url(#uMane)"/>
+            <circle cx="88" cy="116" r="6" fill="#4a1d3f"/>
+            <path d="M70 92 q-20 8 -14 40" stroke="url(#uMane)" stroke-width="12" fill="none" stroke-linecap="round"/>
+            <path d="M130 92 q22 6 16 42" stroke="url(#uMane)" stroke-width="12" fill="none" stroke-linecap="round"/>
+            <circle cx="118" cy="128" r="6" fill="#ffb3d9"/>
+          </svg>
+          <span class="product-emoji">👕</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>FREE SHIPPING OVER $50&nbsp;&nbsp;✦&nbsp;&nbsp;LIMITED DROPS&nbsp;&nbsp;✦&nbsp;&nbsp;PREMIUM COTTON&nbsp;&nbsp;✦&nbsp;&nbsp;SHIPS WORLDWIDE&nbsp;&nbsp;✦&nbsp;&nbsp;</span>
+      <span>FREE SHIPPING OVER $50&nbsp;&nbsp;✦&nbsp;&nbsp;LIMITED DROPS&nbsp;&nbsp;✦&nbsp;&nbsp;PREMIUM COTTON&nbsp;&nbsp;✦&nbsp;&nbsp;SHIPS WORLDWIDE&nbsp;&nbsp;✦&nbsp;&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ============ SHOP ============ -->
+  <section class="section" id="shop">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">The Collection</span>
+          <h2>Shop the merch</h2>
+        </div>
+        <p class="muted" style="max-width:34ch">Every order is printed on demand with premium blanks. Pick your favorites.</p>
+      </div>
+
+      <div class="grid grid--products" id="productGrid">
+        <!-- product -->
+        <article class="card" data-product="tee-classic" data-name="Classic Logo Tee" data-price="28" data-emoji="👕">
+          <div class="card__media"><span class="badge">Bestseller</span><span class="product-emoji">👕</span></div>
+          <div class="card__body">
+            <div class="card__title">Classic Logo Tee</div>
+            <p class="muted" style="font-size:.9rem;margin:0">Heavyweight 100% combed cotton. Unisex fit.</p>
+            <div class="swatches"></div>
+            <div class="card__row">
+              <span class="price">$28 <s>$34</s></span>
+              <button class="btn btn--sm" data-add>Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-product="hoodie-premium" data-name="Premium Hoodie" data-price="58" data-emoji="🧥">
+          <div class="card__media"><span class="product-emoji">🧥</span></div>
+          <div class="card__body">
+            <div class="card__title">Premium Hoodie</div>
+            <p class="muted" style="font-size:.9rem;margin:0">Brushed fleece interior, embroidered mark.</p>
+            <div class="swatches"></div>
+            <div class="card__row">
+              <span class="price">$58</span>
+              <button class="btn btn--sm" data-add>Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-product="cap-snapback" data-name="Snapback Cap" data-price="24" data-emoji="🧢">
+          <div class="card__media"><span class="badge">New</span><span class="product-emoji">🧢</span></div>
+          <div class="card__body">
+            <div class="card__title">Snapback Cap</div>
+            <p class="muted" style="font-size:.9rem;margin:0">Structured 6-panel, adjustable snap.</p>
+            <div class="swatches"></div>
+            <div class="card__row">
+              <span class="price">$24</span>
+              <button class="btn btn--sm" data-add>Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-product="mug-brand" data-name="Brand Mug" data-price="16" data-emoji="☕">
+          <div class="card__media"><span class="product-emoji">☕</span></div>
+          <div class="card__body">
+            <div class="card__title">Brand Mug</div>
+            <p class="muted" style="font-size:.9rem;margin:0">11oz ceramic. Dishwasher safe.</p>
+            <div class="swatches"></div>
+            <div class="card__row">
+              <span class="price">$16</span>
+              <button class="btn btn--sm" data-add>Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-product="sticker-pack" data-name="Sticker Pack" data-price="9" data-emoji="✨">
+          <div class="card__media"><span class="product-emoji">✨</span></div>
+          <div class="card__body">
+            <div class="card__title">Sticker Pack</div>
+            <p class="muted" style="font-size:.9rem;margin:0">Set of 6 die-cut weatherproof vinyl stickers.</p>
+            <div class="swatches"></div>
+            <div class="card__row">
+              <span class="price">$9</span>
+              <button class="btn btn--sm" data-add>Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-product="tote-canvas" data-name="Canvas Tote" data-price="19" data-emoji="👜">
+          <div class="card__media"><span class="product-emoji">👜</span></div>
+          <div class="card__body">
+            <div class="card__title">Canvas Tote</div>
+            <p class="muted" style="font-size:.9rem;margin:0">Heavy 12oz natural canvas, screen printed.</p>
+            <div class="swatches"></div>
+            <div class="card__row">
+              <span class="price">$19</span>
+              <button class="btn btn--sm" data-add>Add to cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section section--tight" id="about" style="background:var(--surface-2)">
+    <div class="container">
+      <div class="about">
+        <div class="about__avatar">
+          🧑‍🎨
+          <svg class="unicorn-mascot" width="84" height="84" viewBox="0 0 200 200" style="position:absolute;bottom:8px;right:8px" aria-hidden="true">
+            <path d="M100 40 L110 78 L90 78 Z" fill="#c86bff"/>
+            <ellipse cx="100" cy="120" rx="48" ry="42" fill="#fff" stroke="#ffd0ea" stroke-width="3"/>
+            <circle cx="88" cy="116" r="5" fill="#4a1d3f"/>
+          </svg>
+        </div>
+        <div>
+          <span class="eyebrow">About me</span>
+          <h2>Hey, I'm Kyler 👋</h2>
+          <p class="muted">I design and drop small-batch merch for a community that likes things a little different. What started as doodles on hoodies turned into a full brand — every piece here is something I'd actually wear. Thanks for being part of it.</p>
+          <div class="stat-row">
+            <div class="stat"><b>120K+</b><span>followers</span></div>
+            <div class="stat"><b>30+</b><span>drops</span></div>
+            <div class="stat"><b>4.9★</b><span>avg rating</span></div>
+          </div>
+          <div class="about__socials">
+            <a class="btn btn--ghost btn--sm" href="#watch">▶ YouTube</a>
+            <a class="btn btn--ghost btn--sm" href="#">📸 Instagram</a>
+            <a class="btn btn--ghost btn--sm" href="#">🎵 TikTok</a>
+            <a class="btn btn--ghost btn--sm" href="#">✉ Contact</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WATCH (YouTube) ============ -->
+  <section class="section" id="watch">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">From the channel</span>
+          <h2>Watch the latest</h2>
+        </div>
+        <a href="#" class="btn btn--ghost btn--sm">Subscribe on YouTube</a>
+      </div>
+      <div class="grid video-grid">
+        <div class="video">
+          <iframe class="video__frame" src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ" title="Latest video" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          <div class="video__cap">Behind the latest drop</div>
+        </div>
+        <div class="video">
+          <iframe class="video__frame" src="https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ" title="Studio tour" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          <div class="video__cap">Studio tour + how it's made</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER ============ -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="cta-band">
+        <span class="eyebrow">Don't miss a drop</span>
+        <h2>Get early access</h2>
+        <p class="muted">Subscribers get first dibs and 10% off the next release.</p>
+        <form class="newsletter" id="newsletterForm">
+          <input class="input" type="email" placeholder="you@email.com" required aria-label="Email address" />
+          <button class="btn" type="submit">Notify me</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div><strong>KYLER</strong> · © 2026 · Made with 💖</div>
+      <div class="footer-links">
+        <a href="#shop">Shop</a><a href="#about">About</a><a href="#watch">Watch</a>
+        <a href="index.html">Themes</a><a href="#">Shipping</a><a href="#">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ CART DRAWER ============ -->
+  <aside class="drawer" id="cart" aria-label="Shopping cart">
+    <div class="drawer__head">
+      <h3>Your cart</h3>
+      <button class="icon-btn" data-close aria-label="Close cart">✕</button>
+    </div>
+    <div class="drawer__body" id="cartItems"></div>
+    <div class="drawer__foot">
+      <div class="summary-row"><span class="muted">Subtotal</span><span class="summary-total" id="cartTotal">$0.00</span></div>
+      <button class="btn btn--accent btn--block" id="checkoutBtn" disabled>Checkout with Stripe</button>
+      <p class="muted center" style="font-size:.78rem;margin:10px 0 0">🔒 Secure checkout · Demo mode</p>
+    </div>
+  </aside>
+
+  <!-- ============ THEME STUDIO ============ -->
+  <aside class="drawer drawer--left" id="studio" aria-label="Theme studio">
+    <div class="drawer__head">
+      <h3>🎨 Theme Studio</h3>
+      <button class="icon-btn" data-close aria-label="Close theme studio">✕</button>
+    </div>
+    <div class="drawer__body"></div>
+  </aside>
+
+  <button class="studio-toggle" id="studioToggle">🎨 Customize</button>
+  <div class="scrim" id="scrim"></div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

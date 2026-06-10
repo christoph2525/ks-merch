@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="white">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KYLER — Pick a look</title>
+  <meta name="description" content="Theme gallery for Kyler's merch store — preview each design direction." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Baloo+2:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/base.css" />
+  <link rel="stylesheet" href="assets/themes.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎨</text></svg>" />
+  <style>
+    /* gallery-only styles */
+    .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+    .theme-card {
+      border-radius: calc(var(--radius) + 8px); overflow: hidden; border: 1px solid var(--border);
+      box-shadow: var(--shadow); background: var(--surface); display: flex; flex-direction: column;
+      transition: transform .18s ease, box-shadow .2s ease;
+    }
+    .theme-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+    /* each preview is a self-contained mini storefront, scoped by data-theme */
+    .preview { padding: 22px; min-height: 230px; display: flex; flex-direction: column; gap: 14px; position: relative; overflow: hidden; }
+    .preview__bar { display: flex; align-items: center; gap: 8px; }
+    .preview__mark { width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; color: #fff; font-weight: 700; font-size: .8rem; }
+    .preview__title { font-family: var(--pv-display); font-weight: 700; font-size: 1.5rem; line-height: 1.1; }
+    .preview__chips { display: flex; gap: 8px; flex-wrap: wrap; margin-top: auto; }
+    .preview__chip { padding: 7px 14px; border-radius: 999px; font-size: .8rem; font-weight: 600; font-family: var(--pv-display); }
+    .preview__tiles { display: flex; gap: 8px; }
+    .preview__tile { flex: 1; aspect-ratio: 1/1; border-radius: 12px; display: grid; place-items: center; font-size: 1.6rem; }
+    .theme-card__foot { padding: 18px 22px; border-top: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .theme-card__name { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; }
+    .theme-card__desc { color: var(--muted); font-size: .85rem; }
+    @media (max-width: 760px) { .gallery { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__row">
+      <a href="#" class="brand"><span class="brand__mark">K</span> KYLER</a>
+      <nav class="nav">
+        <a class="nav__cta" href="store.html">Open store →</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section section--tight center">
+    <div class="container">
+      <span class="eyebrow">Design directions</span>
+      <h1 style="max-width:16ch;margin-inline:auto">Pick a look for the store</h1>
+      <p class="muted" style="max-width:52ch;margin:0 auto 8px">Four starting directions below — click any one to open the full, working store in that theme. Inside, hit <strong>🎨 Customize</strong> to fine-tune colors, swap fonts, toggle unicorns ✨, and copy the result as CSS.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="gallery">
+
+        <!-- WHITE -->
+        <div class="theme-card">
+          <div class="preview" data-theme="white" style="background:var(--hero-gradient);--pv-display:'Space Grotesk',sans-serif">
+            <div class="preview__bar">
+              <span class="preview__mark" style="background:#5b5bff">K</span>
+              <strong style="font-family:var(--pv-display)">KYLER</strong>
+            </div>
+            <div class="preview__title" style="color:#16161d">Clean & editorial.</div>
+            <div class="preview__tiles">
+              <div class="preview__tile" style="background:#f5f5f7">👕</div>
+              <div class="preview__tile" style="background:#f5f5f7">🧢</div>
+              <div class="preview__tile" style="background:#f5f5f7">☕</div>
+            </div>
+            <div class="preview__chips">
+              <span class="preview__chip" style="background:#16161d;color:#fff">Shop now</span>
+              <span class="preview__chip" style="background:#fff;color:#16161d;border:1.5px solid #e6e6ec">About</span>
+            </div>
+          </div>
+          <div class="theme-card__foot">
+            <div>
+              <div class="theme-card__name">White Minimal</div>
+              <div class="theme-card__desc">Premium, gallery-like, lets product photos pop.</div>
+            </div>
+            <a class="btn btn--sm" href="store.html?theme=white">Preview →</a>
+          </div>
+        </div>
+
+        <!-- RAINBOW -->
+        <div class="theme-card">
+          <div class="preview" data-theme="rainbow" style="background:var(--hero-gradient);--pv-display:'Baloo 2',sans-serif">
+            <div class="preview__bar">
+              <span class="preview__mark" style="background:linear-gradient(135deg,#ff2d8e,#6a2cff)">K</span>
+              <strong style="font-family:var(--pv-display);color:#1c1130">KYLER</strong>
+            </div>
+            <div class="preview__title" style="background:linear-gradient(120deg,#ff2d8e,#6a2cff 50%,#00c2c7);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">Loud & joyful.</div>
+            <div class="preview__tiles">
+              <div class="preview__tile" style="background:#fff4fb">👕</div>
+              <div class="preview__tile" style="background:#fff4fb">🌈</div>
+              <div class="preview__tile" style="background:#fff4fb">✨</div>
+            </div>
+            <div class="preview__chips">
+              <span class="preview__chip" style="background:linear-gradient(135deg,#ff2d8e,#6a2cff);color:#fff">Shop now</span>
+              <span class="preview__chip" style="background:#fff;color:#6a2cff">About</span>
+            </div>
+          </div>
+          <div class="theme-card__foot">
+            <div>
+              <div class="theme-card__name">Rainbow 🌈</div>
+              <div class="theme-card__desc">Bold gradients, playful, high-energy brand.</div>
+            </div>
+            <a class="btn btn--sm" href="store.html?theme=rainbow">Preview →</a>
+          </div>
+        </div>
+
+        <!-- PINK UNICORN -->
+        <div class="theme-card">
+          <div class="preview" data-theme="pink" style="background:var(--hero-gradient);--pv-display:'Baloo 2',sans-serif">
+            <span style="position:absolute;top:10px;right:12px;font-size:2.4rem">🦄</span>
+            <div class="preview__bar">
+              <span class="preview__mark" style="background:linear-gradient(135deg,#ff4fa3,#c86bff)">K</span>
+              <strong style="font-family:var(--pv-display);color:#4a1d3f">KYLER</strong>
+            </div>
+            <div class="preview__title" style="color:#ff4fa3">Cute & dreamy.</div>
+            <div class="preview__tiles">
+              <div class="preview__tile" style="background:#ffe9f6">👕</div>
+              <div class="preview__tile" style="background:#ffe9f6">🦄</div>
+              <div class="preview__tile" style="background:#ffe9f6">💖</div>
+            </div>
+            <div class="preview__chips">
+              <span class="preview__chip" style="background:linear-gradient(135deg,#ff4fa3,#c86bff);color:#fff">Shop now</span>
+              <span class="preview__chip" style="background:#fff;color:#ff4fa3">About</span>
+            </div>
+          </div>
+          <div class="theme-card__foot">
+            <div>
+              <div class="theme-card__name">Pink Unicorn 🦄</div>
+              <div class="theme-card__desc">Soft pinks, sparkles, rounded & friendly.</div>
+            </div>
+            <a class="btn btn--sm" href="store.html?theme=pink">Preview →</a>
+          </div>
+        </div>
+
+        <!-- DARK NEON -->
+        <div class="theme-card">
+          <div class="preview" data-theme="dark" style="background:var(--hero-gradient);--pv-display:'Space Grotesk',sans-serif">
+            <div class="preview__bar">
+              <span class="preview__mark" style="background:#00e0c6;color:#04110f">K</span>
+              <strong style="font-family:var(--pv-display);color:#ececf4">KYLER</strong>
+            </div>
+            <div class="preview__title" style="color:#ececf4;text-shadow:0 0 24px rgba(177,75,255,.5)">Sleek & electric.</div>
+            <div class="preview__tiles">
+              <div class="preview__tile" style="background:#1d1d2b">👕</div>
+              <div class="preview__tile" style="background:#1d1d2b">🧥</div>
+              <div class="preview__tile" style="background:#1d1d2b">🎧</div>
+            </div>
+            <div class="preview__chips">
+              <span class="preview__chip" style="background:#00e0c6;color:#04110f">Shop now</span>
+              <span class="preview__chip" style="background:transparent;color:#ececf4;border:1.5px solid #2a2a3d">About</span>
+            </div>
+          </div>
+          <div class="theme-card__foot">
+            <div>
+              <div class="theme-card__name">Dark Neon</div>
+              <div class="theme-card__desc">Moody, premium, streetwear-leaning.</div>
+            </div>
+            <a class="btn btn--sm" href="store.html?theme=dark">Preview →</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="center" style="margin-top:40px">
+        <a class="btn" href="store.html">Open the full store →</a>
+        <p class="muted" style="font-size:.84rem;margin-top:14px">Not sure yet? Open the store and use 🎨 Customize to mix your own — every color is editable and your changes are saved.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div><strong>KYLER</strong> · merch store concept</div>
+      <div class="footer-links"><a href="store.html">Store</a></div>
+    </div>
+  </footer>
+
+</body>
+</html>
